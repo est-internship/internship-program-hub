@@ -3,7 +3,10 @@
     "grade1112": "18 September – 18 December 2026",
     "grade10Dates": "13 January – 13 April",
     "grade10Year": "2027",
-    "minMeetings": 14
+    "minMeetings": 14,
+    "maxAbsent": 3,
+    "minHours": 5,
+    "maxHours": 8
   },
   "companies": [
     {
