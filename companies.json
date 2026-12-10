@@ -290,5 +290,262 @@
         }
       ]
     }
+  ],
+  "program": {
+    "about": "Guided by the philosophy of constructive learning, EcoSocioTech School encourages students to build their own knowledge and understanding of the world through hands-on experiences and reflection. Our school also emphasizes real-world problem solving, helping students connect their learning to everyday life and develop practical skills for the future.",
+    "whatIs": [
+      "In a continuous effort to build our students' understanding and to introduce students to real-life work situations, EcoSocioTech High School – TB. Simatupang requires its students to observe and learn directly from professionals in the workplace.",
+      "By stepping into a professional setting, students are challenged to refine their practical skills and bridge the gap between their educational foundations and their future career aspirations."
+    ],
+    "quote": "This program serves its purpose best with the support of society.",
+    "internDay": "Wednesdays",
+    "notes": [
+      "11th graders who are doing student service can do the internship next semester.",
+      "Students who plan to intern on holidays must inform the Internship Facilitator and advisors."
+    ],
+    "flow": [
+      "Preparation",
+      "Research",
+      "Application",
+      "Selection",
+      "Internship",
+      "Presentation"
+    ],
+    "flowByCompany": [
+      4,
+      5
+    ],
+    "flowNote": "For 10th graders, steps 1–4 happen in the Introduction to Internship class.",
+    "studentRole": [
+      "Tasks must be related to the company's core business.",
+      "Tasks should prioritize substantive work over physical or clerical tasks. Clerical or manual tasks are permitted if they are fundamental to the company's core business.",
+      "Students must be provided with meaningful tasks that encourage growth.",
+      "Tasks must give students opportunities to demonstrate and document leadership and collaborative competencies within a professional team."
+    ],
+    "companyRole": [
+      "Uphold child protection as stipulated in applicable laws and government regulations.",
+      "Provide a safe and supportive work environment.",
+      "Appoint a mentor/supervisor to guide and assist the students.",
+      "Assign tasks appropriate to the students' abilities.",
+      "Provide feedback to the school regarding the students' performance."
+    ],
+    "benefits": [
+      {
+        "title": "Lunch",
+        "text": "Students are encouraged to bring their own lunch during the internship."
+      },
+      {
+        "title": "Transportation",
+        "text": "Students travel to the venue by their own means of transportation."
+      },
+      {
+        "title": "Intern fee",
+        "text": "Professional compensation is not mandatory, but it is appreciated."
+      }
+    ],
+    "shieldtech": {
+      "intro": "The Internship Program uses our school application system, SHIELDTECH. Students, teachers and the Internship Facilitator all use it.",
+      "items": [
+        {
+          "title": "Reference letter",
+          "text": "Request your reference letter through SHIELDTECH."
+        },
+        {
+          "title": "Logbook approval",
+          "text": "For each of the 14 logbook entries, upload proof of mentor approval: a photo of a signed document or a picture of your session with the mentor."
+        },
+        {
+          "title": "Evaluation form",
+          "text": "Print the completed evaluation form for your mentor to review and sign."
+        }
+      ]
+    },
+    "howToApply": [
+      "Open the Directory and choose a company that still has places left.",
+      "Contact the Internship Facilitator and tell them which company you are interested in.",
+      "Prepare your CV and Application Letter."
+    ]
+  },
+  "contact": {
+    "email": "hs.internship@est-school.sch.id",
+    "phone": "(+62)812 - 3567 - 4227",
+    "address": "Jl. TB Simatupang No.8, RT.1/RW.2, Cilandak Bar., Kec. Cilandak, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12430"
+  },
+  "pastPartners": [
+    {
+      "field": "Agriculture, Food & Natural Resources",
+      "companies": [
+        "PT Cirebon Electric Power",
+        "PT Pertamina Hulu Indonesia",
+        "PT. Central Proteina Prima",
+        "BEPI (Bangun Energi Pusaka Indonesia)",
+        "Danone"
+      ]
+    },
+    {
+      "field": "Architecture & Construction",
+      "companies": [
+        "Aedi Interior Design",
+        "USP Architects",
+        "Nippon Koei",
+        "Rani Block",
+        "PT Axon 90",
+        "FusionArc Architect",
+        "PT Wiratman"
+      ]
+    },
+    {
+      "field": "Arts, Audio/Video Technology & Communications",
+      "companies": [
+        "Broadcast Design Indonesia",
+        "Hi Jakarta Production",
+        "indoXPLORE",
+        "Cretivox",
+        "Jakarta Dance Svenue",
+        "The Jakarta Post"
+      ]
+    },
+    {
+      "field": "Business, Management & Administration",
+      "companies": [
+        "PT. Murti Indah Sentosa",
+        "Batik Chic",
+        "Rimba Baca",
+        "Saint P",
+        "Grand Padjajaran Residence",
+        "PT.NUC",
+        "PT. Perforindo Teknika"
+      ]
+    },
+    {
+      "field": "Education & Training",
+      "companies": [
+        "Hasta Sakti Indonesia Fencing Club",
+        "PUPA Center",
+        "Life On Piano",
+        "Andante Music School",
+        "Rimba Baca",
+        "Smartbox",
+        "Talkgazine"
+      ]
+    },
+    {
+      "field": "Finance",
+      "companies": [
+        "Bank Mandiri",
+        "Nindya Karya",
+        "Maybank",
+        "BCA Digital",
+        "PT Howden Insurance Brokers",
+        "Royal Trust Fund",
+        "DJP"
+      ]
+    },
+    {
+      "field": "Government & Public Administration",
+      "companies": [
+        "Otoritas Jasa Keuangan (OJK)",
+        "Kementerian Luar Negeri Republik Indonesia",
+        "Kementerian Ekonomi Kreatif",
+        "BNN (Badan Narkotika Nasional)"
+      ]
+    },
+    {
+      "field": "Health Science",
+      "companies": [
+        "Paediatrica Indonesiana",
+        "Rumah Sakit Mitra Keluarga",
+        "Dianoia Beauty Clinic",
+        "Rumah Sakit Hermina Daan Mogot",
+        "Siloam Hospitals"
+      ]
+    },
+    {
+      "field": "Hospitality & Tourism",
+      "companies": [
+        "Liberica",
+        "Edensor Hills",
+        "Starbucks",
+        "Kopi Nako Daur Baur",
+        "The Hub Indonesia",
+        "Bites by dels",
+        "PT Grandwhiz"
+      ]
+    },
+    {
+      "field": "Human Services",
+      "companies": [
+        "PT Resik Cemerlang",
+        "PT Sinergis Inti Solusi",
+        "PT Anugerah Bhakti Bumi",
+        "USS Networks",
+        "Habitats for Humanity"
+      ]
+    },
+    {
+      "field": "Information Technology",
+      "companies": [
+        "Nusameta WIR Group",
+        "Dataxet Sonar",
+        "Metso",
+        "Juniper",
+        "House of Analytics",
+        "Spradz",
+        "Nusameta"
+      ]
+    },
+    {
+      "field": "Law",
+      "companies": [
+        "Imran Ganie & Partners",
+        "Wibhisana and Partners Law Firm",
+        "ADAMS & CO Law firm",
+        "Interpol",
+        "Minamas Plantation"
+      ]
+    },
+    {
+      "field": "Manufacturing",
+      "companies": [
+        "Elerctrum",
+        "TeknoTuner",
+        "PT. Dwi Mulya Teknik",
+        "KBM Auto Service Specialist Mercedez Benz",
+        "PT. Setiajaya Toyota",
+        "Mattel"
+      ]
+    },
+    {
+      "field": "Marketing, Sales & Service",
+      "companies": [
+        "SpinPro",
+        "PT Definite Maji Arsana",
+        "Kanmo group",
+        "Telkomsel",
+        "Indico",
+        "Celsius Creative Lab",
+        "Lesiga Decoration"
+      ]
+    },
+    {
+      "field": "STEM",
+      "companies": [
+        "PT Duraquipt Cemerlang",
+        "PT IMEC international Service",
+        "PT Hybrid power",
+        "Black & Veatch",
+        "Enmintech",
+        "PT. Indo Tembangraya Megah"
+      ]
+    },
+    {
+      "field": "Transportation & Logistics",
+      "companies": [
+        "PT Traveloka Indonesia",
+        "PT Eurindo Global Transportation",
+        "PT ABL Logistics",
+        "PT Segara Laju Perkasa"
+      ]
+    }
   ]
 }

@@ -1,11 +1,18 @@
 # EST Internship Hub + Survival Guide
 
-One password-protected website with two sides: the **Internship Hub** (companies and opportunities) and the **Survival Guide** (first-internship help). Use the two big buttons at the top to switch.
+One password-protected website with two sides: the **Internship Hub** (companies and the program) and the **Survival Guide** (first-internship help). Use the switch at the top right to move between them.
+
+The design follows the *EST High School – Internship Booklet* (navy, green, orange and blue; leaf, circle and square shapes).
 
 Files:
 - `index.html` is the website (design and password lock). The page content is encrypted inside it.
 - `content.json` is the written content of the **Survival Guide**.
-- `companies.json` is the **Internship Hub** data: dates in `settings`, and one block per company in `companies` (name, field, quota, filled, address, url, roles). `url` is the company webpage; leave it as an empty "" if there is none yet, and the link and webpage box are hidden..
+- `companies.json` is the **Internship Hub** data:
+  - `settings`: internship dates and attendance numbers.
+  - `companies`: one block per company (name, field, quota, filled, address, url, notes, roles). `url` is the company webpage; leave it as an empty "" if there is none yet, and the link is hidden. The icon on each card is chosen automatically from the `field`.
+  - `program`: the text on the **About the Program** page (what the program is, notes, the 6-step flow, students' and company's roles, benefits, SHIELDTECH steps, how to apply). `flowByCompany` lists the step numbers marked "Facilitated by the internship company".
+  - `contact`: the email, phone and address shown in the footer.
+  - `pastPartners`: the "Companies that have supported our program" list, grouped by field.
 - `.nojekyll` is an empty helper file for GitHub Pages. Keep it.
 
 ## Put it online with GitHub Pages (free)
@@ -14,6 +21,8 @@ Files:
 2. Upload all five files and click **Commit changes**.
 3. Open **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then **Save**.
 4. After 1–2 minutes the site is at `https://YOUR-USERNAME.github.io/est-hub/`.
+
+If you already have the site online, just upload the new `index.html`, `companies.json` and `content.json` over the old ones.
 
 ## Edit
 
