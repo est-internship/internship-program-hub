@@ -9,8 +9,8 @@ Files:
 - `content.json` is the written content of the **Survival Guide**.
 - `companies.json` is the **Internship Hub** data:
   - `settings`: internship dates and attendance numbers.
-  - `companies`: one block per company (name, email, field, quota, filled, address, url, notes, roles). `url` is the company webpage and `email` is the company email shown on the card; leave either as an empty "" if there is none yet, and it is hidden. The icon on each card is chosen automatically from the `field`.
-  - To show a company as **Coming soon** (greyed out, cannot be opened), add `"comingSoon": true,` to its block. When its details are ready, delete that line and fill in `roles`.
+  - `companies`: one block per company (name, field, quota, filled, address, url, mentor, notes, roles). `url` is the company webpage; leave it as an empty "" if there is none yet, and the link is hidden. `mentor` holds the mentor's `name`, `position` and `emails` (a list, so a mentor can have more than one email: `["a@x.com", "b@x.com"]`). These show on the card and on the company page, with a button that copies them. The icon on each card is chosen automatically from the `field`.
+  - To show a company as **COMING SOON** (greyed out, cannot be opened), add `"comingSoon": true,` to its block. When its details are ready, delete that line and add its `mentor` and `roles`.
   - `program`: the text on the **About the Program** page (what the program is, notes, the 6-step flow, students' and company's roles, benefits, SHIELDTECH steps, how to apply). `flowByCompany` lists the step numbers marked "Facilitated by the internship company".
   - `contact`: the email, phone and address shown in the footer.
   - `pastPartners`: the "Companies that have supported our program" list, grouped by field.

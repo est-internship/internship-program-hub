@@ -13,11 +13,17 @@
       "id": "forum-keadilan",
       "url": "https://www.youtube.com/@forumkeadilanTV",
       "name": "Forum Keadilan",
-      "email": "Angelamichelle2511@gmail.com",
       "field": "Arts, Audio/Video Technology & Communications",
       "quota": 2,
       "filled": 0,
       "address": "Jl. Ir. H. Juanda No.6, RT.14/RW.4, Kb. Klp., Kecamatan Gambir, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10120",
+      "mentor": {
+        "name": "Charlie Adolf L.Tobing",
+        "position": "Head Redaksi",
+        "emails": [
+          "Angelamichelle2511@gmail.com"
+        ]
+      },
       "notes": [],
       "roles": [
         {
@@ -46,11 +52,17 @@
       "id": "wibhisana-and-partners",
       "url": "",
       "name": "Wibhisana and Partners Law Firm",
-      "email": "admin@wnplawfirm.com",
       "field": "Law, Public Safety, Corrections & Security",
       "quota": 1,
-      "filled": 1,
+      "filled": 0,
       "address": "The RANK Place, Jl. Pangeran Antasari Raya No.19 4, RT.4/RW.13, Cilandak Bar., Kec. Cilandak, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12430",
+      "mentor": {
+        "name": "Mega Nitura",
+        "position": "Associate",
+        "emails": [
+          "admin@wnplawfirm.com"
+        ]
+      },
       "notes": [
         "Must be fluent in Bahasa Indonesia!"
       ],
@@ -69,11 +81,17 @@
       "id": "iwec-literacy-academy",
       "url": "https://www.iwecindonesia.com/",
       "name": "IWEC Academy",
-      "email": "iwec.indonesia@gmail.com",
       "field": "Arts, Audio/Video Technology & Communications",
       "quota": 1,
       "filled": 0,
       "address": "Jl. Kemang Raya No.10A, RT.10/RW.1, Bangka, Kec. Mampang Prpt., Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12730",
+      "mentor": {
+        "name": "Fairuza Hanun",
+        "position": "Program Development and Head Mentor",
+        "emails": [
+          "iwec.indonesia@gmail.com"
+        ]
+      },
       "notes": [],
       "roles": [
         {
@@ -88,61 +106,21 @@
       ]
     },
     {
-      "id": "notary-rita-komala-dewi",
-      "url": "",
-      "name": "Notary",
-      "email": "rita.admnotaris@gmail.com",
-      "field": "Government & Public Administration",
-      "quota": 1,
-      "filled": 0,
-      "address": "Jl. Gedung Hijau Raya No. 80 E, Pondok Indah, Jakarta Selatan 12310",
-      "notes": [
-        "Must be fluent in Bahasa Indonesia!"
-      ],
-      "roles": [
-        {
-          "title": "Notarial Intern",
-          "bullets": [
-            "Preparing and verifying the completeness of client documents required for deed drafting.",
-            "Supporting the preparation, drafting, and typing of notarial and/or PPAT deeds under supervision.",
-            "Assisting with legal research related to notarial, civil, and land law matters.",
-            "Providing administrative support in client services, including document follow-ups."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "grandwhiz-hotel",
-      "url": "https://grandwhiz.intiwhiz.com/poinssimatupang/home.php",
-      "name": "Grandwhiz Hotel",
-      "email": "poinsjakarta@grandwhiz.com",
-      "field": "Hospitality & Tourism",
-      "quota": 1,
-      "filled": 0,
-      "address": "Jl. R.A. Kartini No.1, RW.7, Lb. Bulus, Kec. Cilandak, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12440",
-      "notes": [],
-      "roles": [
-        {
-          "title": "Front Desk Intern",
-          "bullets": [
-            "Greet and assist visitors in a professional manner",
-            "Maintain visitor logs and front desk records",
-            "Handle basic inquiries and provide information",
-            "Support administrative tasks (filing, data entry, document preparation)",
-            "Keep the reception area clean and organized"
-          ]
-        }
-      ]
-    },
-    {
       "id": "pupa-center",
       "url": "https://www.pupacenter.org/id/",
       "name": "Pupa Center",
-      "email": "info@pupacenter.com",
       "field": "Human Services",
       "quota": 3,
       "filled": 0,
       "address": "Ruko The Prominence, Jl. Jalur Sutera Alam Sutera No.43 Blok 38E No. 42, RT.003/RW.006, Panunggangan Tim., Kec. Pinang, Kota Tangerang, Banten 15143",
+      "mentor": {
+        "name": "Adlina Attahiroh, M.Psi",
+        "position": "Assistant Coordinator",
+        "emails": [
+          "adlina.attahiroh@pupacenter.org",
+          "info@pupacenter.com"
+        ]
+      },
       "notes": [],
       "roles": [
         {
@@ -161,11 +139,18 @@
       "id": "sinedu-id",
       "url": "https://www.instagram.com/sineduid/",
       "name": "Sinedu.Id",
-      "email": "shantikadwi1707@gmail.com",
       "field": "Arts, Audio/Video Technology & Communications",
       "quota": 3,
       "filled": 0,
       "address": "Jl. Keramat No.3A-C, RT.12/RW.1, Cilandak Tim., Ps. Minggu, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12560",
+      "mentor": {
+        "name": "Anggun Piputri",
+        "position": "Managing Director Sinema Edukasi (Sinedu.id)",
+        "emails": [
+          "shantikadwi1707@gmail.com",
+          "anggun.piputri@gmail.com"
+        ]
+      },
       "notes": [],
       "roles": [
         {
@@ -184,11 +169,17 @@
       "id": "rollerskool",
       "url": "https://www.autorymudaindonesia.com/",
       "name": "PT Autory Muda (RollerSkool)",
-      "email": "hr@rollerskool.com",
       "field": "Education & Training",
       "quota": 4,
       "filled": 0,
       "address": "Jl. Bintaro Utara No.14, Bintaro, Kec. Pesanggrahan, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12330",
+      "mentor": {
+        "name": "Vanessa Luna Maulida",
+        "position": "Head of Human Resource",
+        "emails": [
+          "hr@rollerskool.com"
+        ]
+      },
       "notes": [],
       "roles": [
         {
@@ -239,11 +230,17 @@
       "id": "bhumi-modern-living",
       "url": "https://www.instagram.com/hidup.di.bhumi/?hl=en",
       "name": "BHUMI Modern Living",
-      "email": "Satriacakra4@gmail.com",
       "field": "Architecture & Construction",
       "quota": 3,
       "filled": 0,
       "address": "Jl. Gn. Indah VIII, Cireundeu, Kec. Ciputat Tim., Kota Tangerang Selatan, Banten 15419",
+      "mentor": {
+        "name": "Satria Maha Cakra",
+        "position": "Kepala Komite Manajemen Kerjasama Operasi (KSO)",
+        "emails": [
+          "Satriacakra4@gmail.com"
+        ]
+      },
       "notes": [],
       "roles": [
         {
@@ -261,11 +258,17 @@
       "id": "scura-salix-sanctuary",
       "url": "https://sthree.co.id/",
       "name": "Scura Salix Sanctuary",
-      "email": "revanzaj@shtree.co.id",
       "field": "Information Technology",
       "quota": 3,
       "filled": 0,
       "address": "Grand Puri Niaga K6 2M-2L, Jl. Puri Kencana, RT.11/RW.7, South Kembangan, Kembangan, West Jakarta City, Jakarta 11610",
+      "mentor": {
+        "name": "Revanza Juliansyah",
+        "position": "Manager Professional Services",
+        "emails": [
+          "revanzaj@shtree.co.id"
+        ]
+      },
       "notes": [],
       "roles": [
         {
@@ -283,40 +286,37 @@
       "id": "bee-well",
       "url": "https://beewellindonesia.com/",
       "name": "PT Lemonpotts Sinergia Indonesia (Bee Well)",
-      "email": "nala.achmad@lemonpotts.com",
       "field": "Human Services",
       "quota": 2,
       "filled": 0,
       "address": "Mula by Galeria Jakarta, Jl. TB Simatupang No.17, RT.6/RW.9, Cilandak Bar., Kec. Cilandak, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12430",
+      "comingSoon": true,
       "notes": [],
-      "roles": [],
-      "comingSoon": true
+      "roles": []
     },
     {
       "id": "qanna",
       "url": "https://www.qannaofficial.com/",
       "name": "QANNA",
-      "email": "anya.annastasya@gmail.com",
       "field": "Business, Management & Administration",
       "quota": 1,
       "filled": 0,
       "address": "Jl. Cipulir Permai No.1 Blk N, RT.6/RW.12, Grogol Sel., Kec. Kebayoran Lama, Kota Jakarta Selatan, DKI Jakarta 12220",
+      "comingSoon": true,
       "notes": [],
-      "roles": [],
-      "comingSoon": true
+      "roles": []
     },
     {
       "id": "rs-sammarie-wijaya",
       "url": "",
       "name": "RS SamMarie Wijaya",
-      "email": "",
       "field": "Health Science",
       "quota": 0,
       "filled": 0,
       "address": "Jl. Wijaya I No.45, RT.10/RW.5, Petogogan, Kec. Kby. Baru, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12170",
+      "comingSoon": true,
       "notes": [],
-      "roles": [],
-      "comingSoon": true
+      "roles": []
     }
   ],
   "program": {
